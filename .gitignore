@@ -1,0 +1,29 @@
+# Sensitive config - copy config.example.php and fill in values
+config.php
+
+# Uploads (user-generated content)
+uploads/
+
+# Debug/test files
+*/debug_*.php
+*/test_*.php
+*/check_*.php
+*_debug.php
+*_test.php
+
+# PHP error logs
+*.log
+php_error_log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# All the redundant markdown docs in root (optional - remove if you want them)
+# ADMIN_*.md
+# MERCHANT_*.md
+# FIX_*.md
